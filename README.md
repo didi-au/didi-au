@@ -13,6 +13,7 @@ I build decision-focused projects using Australian data and realistic operationa
 | Project | Focus | Evidence | Links |
 |---|---|---|---|
 | **Queensland Road Safety Investment Prioritisation** | Data analysis and decision intelligence | Modelled 415,407 official crash records, integrated ABS population, built a reproducible SQLite warehouse and recommended separate absolute-burden and regional diagnostic tracks. | [Live dashboard](https://didi-au.github.io/queensland-road-safety-analytics/) · [Repository](https://github.com/didi-au/queensland-road-safety-analytics) |
+| **NDIS Market Concentration & Scheme Integrity Risk** | Data and policy analysis | Analysed NDIA provider-payment concentration by state and support class using Python, SQL, a SQLite star schema and Power BI, with explicit safeguards against treating concentration as evidence of misconduct. | [Power BI evidence](https://github.com/didi-au/ndis-market-concentration#power-bi-report) · [Repository](https://github.com/didi-au/ndis-market-concentration) |
 | **Disability-Service Incident Reporting Process Redesign** | Business analysis and process improvement | Translated current Australian requirements into process maps, 22 prioritised requirements, user stories, traceability, privacy controls and 16 designed UAT scenarios, supported by 480 synthetic incidents. | [Live dashboard](https://didi-au.github.io/disability-incident-process-redesign/) · [Repository](https://github.com/didi-au/disability-incident-process-redesign) |
 
 ## Data analysis
@@ -26,6 +27,20 @@ I build decision-focused projects using Australian data and realistic operationa
 **Skills demonstrated:** Python ingestion, SQL CTEs and window functions, dimensional modelling, SQLite, automated validation, data visualisation, interpretation boundaries and executive recommendations.
 
 [Read the case study](https://github.com/didi-au/queensland-road-safety-analytics#readme)
+
+### NDIS Market Concentration & Scheme Integrity Risk
+
+**Question:** where is provider payment concentration highest, and what does it mean for NDIS market resilience and oversight?
+
+**Recommendation:** use concentration as a diagnostic signal for thin-market exposure, service-continuity risk and proportionate oversight. Do not treat a concentrated market as proof of fraud or provider misconduct.
+
+**Evidence:** the national top-10 provider share was 5%, but the Northern Territory reached 27%, Tasmania 26% and the ACT 24%—showing why a national average can conceal local market conditions.
+
+**Skills demonstrated:** NDIA public-data ingestion, Python transformation, SQL, SQLite star-schema modelling, Power BI, DAX, Chart.js, risk tiering and careful interpretation of policy limitations.
+
+[Read the case study and view the Power BI evidence](https://github.com/didi-au/ndis-market-concentration#readme)
+
+**Related engineering study:** [NDIS Regional Plan Utilisation](https://github.com/didi-au/ndis-regional-utilisation) — a DuckDB bronze/silver/gold pipeline comparing Central Queensland utilisation (67%) with Brisbane (73%), including automated quality gates and a Power BI-ready Parquet handoff.
 
 ## Business analysis
 
